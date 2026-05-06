@@ -29,7 +29,7 @@ Prerequisites:
 Clone somewhere stable:
 
 ```sh
-git clone https://github.com/canvanauts/amp-mcp-tools.git ~/tools/amp-mcp-tools
+git clone https://github.com/allenw-canva/amp-mcp-tools.git ~/tools/amp-mcp-tools
 ```
 
 Then add to `~/.config/amp/settings.json`:
